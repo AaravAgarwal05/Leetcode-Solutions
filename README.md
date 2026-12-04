@@ -254,6 +254,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3042-count-prefix-and-suffix-pairs-i](https://github.com/AaravAgarwal05/Leetcode-Solutions/tree/master/3042-count-prefix-and-suffix-pairs-i) |
 | [3045-count-prefix-and-suffix-pairs-ii](https://github.com/AaravAgarwal05/Leetcode-Solutions/tree/master/3045-count-prefix-and-suffix-pairs-ii) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/AaravAgarwal05/Leetcode-Solutions/tree/master/3090-maximum-length-substring-with-two-occurrences) |
+| [3137-minimum-number-of-operations-to-make-word-k-periodic](https://github.com/AaravAgarwal05/Leetcode-Solutions/tree/master/3137-minimum-number-of-operations-to-make-word-k-periodic) |
 | [3227-vowels-game-in-a-string](https://github.com/AaravAgarwal05/Leetcode-Solutions/tree/master/3227-vowels-game-in-a-string) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/AaravAgarwal05/Leetcode-Solutions/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/AaravAgarwal05/Leetcode-Solutions/tree/master/3348-smallest-divisible-digit-product-ii) |
@@ -306,6 +307,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/AaravAgarwal05/Leetcode-Solutions/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/AaravAgarwal05/Leetcode-Solutions/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/AaravAgarwal05/Leetcode-Solutions/tree/master/3090-maximum-length-substring-with-two-occurrences) |
+| [3137-minimum-number-of-operations-to-make-word-k-periodic](https://github.com/AaravAgarwal05/Leetcode-Solutions/tree/master/3137-minimum-number-of-operations-to-make-word-k-periodic) |
 | [3312-sorted-gcd-pair-queries](https://github.com/AaravAgarwal05/Leetcode-Solutions/tree/master/3312-sorted-gcd-pair-queries) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/AaravAgarwal05/Leetcode-Solutions/tree/master/3471-find-the-largest-almost-missing-integer) |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/AaravAgarwal05/Leetcode-Solutions/tree/master/3518-smallest-palindromic-rearrangement-ii) |
@@ -324,6 +326,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2244-minimum-rounds-to-complete-all-tasks](https://github.com/AaravAgarwal05/Leetcode-Solutions/tree/master/2244-minimum-rounds-to-complete-all-tasks) |
 | [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/AaravAgarwal05/Leetcode-Solutions/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/AaravAgarwal05/Leetcode-Solutions/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
+| [3137-minimum-number-of-operations-to-make-word-k-periodic](https://github.com/AaravAgarwal05/Leetcode-Solutions/tree/master/3137-minimum-number-of-operations-to-make-word-k-periodic) |
 | [3312-sorted-gcd-pair-queries](https://github.com/AaravAgarwal05/Leetcode-Solutions/tree/master/3312-sorted-gcd-pair-queries) |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/AaravAgarwal05/Leetcode-Solutions/tree/master/3518-smallest-palindromic-rearrangement-ii) |
 | [3692-majority-frequency-characters](https://github.com/AaravAgarwal05/Leetcode-Solutions/tree/master/3692-majority-frequency-characters) |
