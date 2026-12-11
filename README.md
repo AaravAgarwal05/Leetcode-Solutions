@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2089-find-target-indices-after-sorting-array](https://github.com/AaravAgarwal05/Leetcode-Solutions/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/AaravAgarwal05/Leetcode-Solutions/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2121-intervals-between-identical-elements](https://github.com/AaravAgarwal05/Leetcode-Solutions/tree/master/2121-intervals-between-identical-elements) |
+| [2239-find-closest-number-to-zero](https://github.com/AaravAgarwal05/Leetcode-Solutions/tree/master/2239-find-closest-number-to-zero) |
 | [2244-minimum-rounds-to-complete-all-tasks](https://github.com/AaravAgarwal05/Leetcode-Solutions/tree/master/2244-minimum-rounds-to-complete-all-tasks) |
 | [2256-minimum-average-difference](https://github.com/AaravAgarwal05/Leetcode-Solutions/tree/master/2256-minimum-average-difference) |
 | [2301-match-substring-after-replacement](https://github.com/AaravAgarwal05/Leetcode-Solutions/tree/master/2301-match-substring-after-replacement) |
